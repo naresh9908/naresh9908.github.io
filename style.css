@@ -52,3 +52,4 @@ footer{text-align:center;padding:30px;color:var(--soft);border-top:4px dotted va
 @media(max-width:800px){.hero,.feature,.pair{grid-template-columns:1fr}.hero{min-height:0}section{padding:48px 0}.trace>li{grid-template-columns:1fr;gap:6px}.logo{margin-right:0}nav{padding:8px 10px;gap:0}nav a{padding:6px 8px;font-size:14px}}
 @media(max-width:420px){nav a:not(.logo)::before{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+h2{margin-bottom:28px}h2+.sub{margin-top:-20px}.feature p:not(.tags)+p.tags+p,article p.tags+p{margin-top:10px}article p a{color:var(--gold)}
