@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const msgs=[['HELLO, I AM','NARESH'],['C/C++ FIRMWARE','ZEPHYR FreeRTOS'],['4 BUGS PATCHED','NO SOURCE CODE'],['OPEN TO WORK','PRESS GP2']];
+const msgs=[['SYSTEM BOOT OK','RP2350 READY'],['C/C++ FIRMWARE','ZEPHYR FreeRTOS'],['4 BUGS PATCHED','NO SOURCE CODE'],['OPEN TO WORK','FIRMWARE ROLES']];
 let on=false,i=0,timer;
 function write(a,b){clearInterval(timer);let n=0;const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(still){$('#l1').textContent=a;$('#l2').textContent=b;return}
