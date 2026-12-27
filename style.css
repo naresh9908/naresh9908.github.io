@@ -53,3 +53,4 @@ footer{text-align:center;padding:30px;color:var(--soft);border-top:4px dotted va
 @media(max-width:420px){nav a:not(.logo)::before{display:none}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 h2{margin-bottom:28px}h2+.sub{margin-top:-20px}.feature p:not(.tags)+p.tags+p,article p.tags+p{margin-top:10px}article p a{color:var(--gold)}
+.avatar{display:block;width:128px;height:128px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);margin-bottom:18px}
