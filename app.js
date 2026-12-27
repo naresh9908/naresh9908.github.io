@@ -10,7 +10,7 @@ $('#power').onclick=()=>power(!on);
 function next(){if(!on)return power(true);i=(i+1)%msgs.length;write(...msgs[i])}
 $('#bootsel').onclick=next;$('#bootsel').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();next()}};
 document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#ms').textContent=b.dataset.ms+' ms';$('#bar').style.width=(b.dataset.ms/54.67*100)+'%'});
-const out={help:'about, skills, projects, contact, clear',about:'Embedded firmware engineer in Fairfax, VA. M.S. Computer Engineering, GMU.',skills:'C, C++, Python, Zephyr, FreeRTOS, ARM Cortex-M, BLE, Wi-Fi, Ghidra, CUDA.',projects:'Pico 2 firmware reverse engineering, CUDA kernels, K3s cluster, PyTorch house prices.',contact:'nbashabo19@gmail.com\nlinkedin.com/in/nareshbashaboina\ngithub.com/naresh9908'};
+const out={help:'about, skills, projects, contact, clear',about:'Embedded firmware engineer in Fairfax, VA. M.S. Computer Engineering, GMU.',skills:'C, C++, Python, Zephyr, FreeRTOS, ARM Cortex-M, BLE, Wi-Fi, Ghidra, CUDA.',projects:'Pico 2 firmware reverse engineering, CUDA kernels, K3s cluster, PyTorch house prices.',contact:'nbashaboina19@gmail.com\nlinkedin.com/in/nareshbashaboina\ngithub.com/naresh9908'};
 $('#cli').onsubmit=e=>{e.preventDefault();const c=$('#cmd').value.trim().toLowerCase();if(!c)return;const l=$('#log');
   if(c==='clear')l.textContent='';else l.textContent+=`> ${c}\n${Object.hasOwn(out,c)?out[c]:'unknown command. Type help.'}\n`;l.scrollTop=l.scrollHeight;$('#cmd').value=''};
 const links=[...document.querySelectorAll('nav a:not(.logo)')],secs=[...document.querySelectorAll('main section')];
